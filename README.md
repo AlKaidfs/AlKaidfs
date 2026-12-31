@@ -84,6 +84,8 @@ Interested in machine learning, computer vision, and data analysis.
 
 ## 🗂️ Projects by Category
 
+> 🔒 Most repositories are private — feel free to email me if you'd like access to any of them.
+
 ### 🤖 Machine Learning & AI
 
 - [**Titanic**](https://github.com/AlKaidfs/Titanic) — Survival prediction with logistic regression: feature engineering, learning curves and Kaggle-style submission.
