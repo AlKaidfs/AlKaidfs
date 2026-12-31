@@ -40,8 +40,19 @@ Interested in machine learning, computer vision, and data analysis.
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![NetworkX](https://img.shields.io/badge/NetworkX-2C6E49?style=for-the-badge)
+![statsmodels](https://img.shields.io/badge/statsmodels-3A5FCD?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+
+**Data Collection & Text Analysis**
+
+![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge&logo=scrapy&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2CA02C?style=for-the-badge)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge)
+![jieba](https://img.shields.io/badge/jieba-FF6F61?style=for-the-badge)
+![SnowNLP](https://img.shields.io/badge/SnowNLP-4B96E9?style=for-the-badge)
+![WordCloud](https://img.shields.io/badge/WordCloud-6A5ACD?style=for-the-badge)
+![Tushare](https://img.shields.io/badge/Tushare-1E90FF?style=for-the-badge)
 
 **Big Data & Databases**
 
@@ -71,7 +82,16 @@ Interested in machine learning, computer vision, and data analysis.
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 
-## 🧪 Big Data Practice
+## 🗂️ Projects by Category
+
+### 🤖 Machine Learning & AI
+
+- [**Titanic**](https://github.com/AlKaidfs/Titanic) — Survival prediction with logistic regression: feature engineering, learning curves and Kaggle-style submission.
+- [**Digit Recognizer**](https://github.com/AlKaidfs/Digit-Recognizer) — CNN (TensorFlow/Keras) for MNIST handwritten digit recognition, with training curves, model comparison and confusion matrix.
+- [**StockForecast-ARIMA**](https://github.com/AlKaidfs/StockForecast-ARIMA) — Stock price forecasting with ARIMA (statsmodels / pmdarima) on tushare data: 7-day forecast with 95% confidence intervals.
+- [**ultralytics-main**](https://github.com/AlKaidfs/ultralytics-main) — YOLOv8 object detection experiment on a 7-class aquarium dataset, with training runs and weights.
+
+### 🧪 Big Data & Distributed Computing
 
 Hands-on big data practice, developed and run in a **Linux virtual machine**:
 
@@ -80,15 +100,18 @@ Hands-on big data practice, developed and run in a **Linux virtual machine**:
 - [**CustomerLTVPrediction**](https://github.com/AlKaidfs/CustomerLTVPrediction) — Customer lifetime value prediction with Spark MLlib (Random Forest Regressor on RFM features).
 - [**MobilePriceML**](https://github.com/AlKaidfs/MobilePriceML) — Mobile phone price-range classification with Spark MLlib (Decision Tree).
 - [**BigData-Practice**](https://github.com/AlKaidfs/BigData-Practice) — Hadoop MapReduce (OD traffic analysis, job data cleaning & statistics), HDFS Java API, HBase Java client, Spark RDD / SQL, custom Partitioner, and Scala & Spark RDD practice.
+
+### 🕸️ Data Collection & Text Analysis
+
+- [**Weibo-Network-Analysis**](https://github.com/AlKaidfs/Weibo-Network-Analysis) — Social network analysis on Weibo data: mention / topic / interaction / similarity networks, user influence scoring and cascade analysis.
+- [**Weibo-Search**](https://github.com/AlKaidfs/Weibo-Search) — Scrapy-based Weibo search crawler with a "Gaokao" topic dataset (CSV / Excel).
+- [**MovieReviewAnalysis**](https://github.com/AlKaidfs/MovieReviewAnalysis) — Douban movie review crawler + sentiment analysis, TF-IDF keyword extraction and word clouds (SnowNLP / jieba).
+
+### 🎓 Course Practice & Frontend
+
+- [**Minesweeper**](https://github.com/AlKaidfs/Minesweeper) — C++ / EasyX minesweeper game for data structures course design.
+- [**AirTicketSystem**](https://github.com/AlKaidfs/AirTicketSystem) — C console air ticket management system: flights, passengers, booking and refund.
 - [**SortingAlgorithms**](https://github.com/AlKaidfs/SortingAlgorithms) — C++ implementation and timing comparison of bubble, selection, insertion and quick sort.
-
-## 📌 Featured Projects
-
-- [**Titanic**](https://github.com/AlKaidfs/Titanic) — Survival prediction with logistic regression: feature engineering, learning curves and Kaggle-style submission.
-- [**Digit Recognizer**](https://github.com/AlKaidfs/Digit-Recognizer) — CNN (TensorFlow/Keras) for MNIST handwritten digit recognition, with training curves, model comparison and confusion matrix.
-- [**Weibo**](https://github.com/AlKaidfs/Weibo) — Social network analysis on Weibo data: mention / topic / interaction / similarity networks, user influence scoring and cascade analysis.
-- [**ultralytics-main**](https://github.com/AlKaidfs/ultralytics-main) — YOLOv8 object detection experiment on a 7-class aquarium dataset, with training runs and weights.
-- [**PythonProject**](https://github.com/AlKaidfs/PythonProject) — YOLOv8 inference demo and PyTorch / CUDA environment check.
 - [**Login-register**](https://github.com/AlKaidfs/Login-register) — A pure HTML / CSS / JS login & register page with sliding panel animation.
 
 ## 📫 How to Reach Me
