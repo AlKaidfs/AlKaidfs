@@ -73,25 +73,23 @@ Interested in machine learning, computer vision, and data analysis.
 
 ## 🧪 Big Data Practice
 
-- **SparkAirQuality** — Air quality data analysis with Spark SQL: CSV ingestion, cleaning, aggregation and statistics.
-- **SubwayGraphAnalysis** — Subway network analysis with Spark GraphX & Spark SQL: station graph construction and graph metrics.
-- **CustomerLTVPrediction** — Customer lifetime value prediction with Spark MLlib (Random Forest Regressor).
-- **MobilePriceML** — Mobile phone price-range classification with Spark MLlib (Decision Tree / Random Forest).
-- **SparkPartitioner** — Custom Partitioner implementation and experiment in Spark.
-- **sparkDemo** — Spark RDD / Spark SQL hands-on experiments.
-- **Scala** — Scala & Spark RDD practice: top customer spenders analytics.
-- **MR / mapreduceDemo2** — Hadoop MapReduce jobs: OD traffic analysis, job data cleaning & statistics (city / work experience / education).
-- **hdfsDemo2** — HDFS Java API operations: file upload, download, listing and directory management.
-- **hbase** — HBase Java client: connection test and table operations.
+Hands-on big data practice, developed and run in a **Linux virtual machine**:
+
+- [**SparkAirQuality**](https://github.com/AlKaidfs/SparkAirQuality) — Air quality data analysis with Spark SQL: data cleaning, top polluted cities, monthly PM2.5 trends and pollution level statistics.
+- [**SubwayGraphAnalysis**](https://github.com/AlKaidfs/SubwayGraphAnalysis) — Subway network analysis with Spark GraphX: degree centrality and PageRank on the station graph.
+- [**CustomerLTVPrediction**](https://github.com/AlKaidfs/CustomerLTVPrediction) — Customer lifetime value prediction with Spark MLlib (Random Forest Regressor on RFM features).
+- [**MobilePriceML**](https://github.com/AlKaidfs/MobilePriceML) — Mobile phone price-range classification with Spark MLlib (Decision Tree).
+- [**BigData-Practice**](https://github.com/AlKaidfs/BigData-Practice) — Hadoop MapReduce (OD traffic analysis, job data cleaning & statistics), HDFS Java API, HBase Java client, Spark RDD / SQL, custom Partitioner, and Scala & Spark RDD practice.
+- [**SortingAlgorithms**](https://github.com/AlKaidfs/SortingAlgorithms) — C++ implementation and timing comparison of bubble, selection, insertion and quick sort.
 
 ## 📌 Featured Projects
 
-- **Titanic** — Survival prediction with logistic regression: feature engineering, learning curves and Kaggle-style submission.
-- **Digit Recognizer** — CNN (TensorFlow/Keras) for MNIST handwritten digit recognition, with training curves, model comparison and confusion matrix.
-- **Weibo** — Social network analysis on Weibo data: mention / topic / interaction / similarity networks, user influence scoring and cascade analysis.
-- **ultralytics-main** — YOLOv8 object detection experiment on a 7-class aquarium dataset, with training runs and weights.
-- **PythonProject** — YOLOv8 inference demo and PyTorch / CUDA environment check.
-- **Login-register** — A pure HTML / CSS / JS login & register page with sliding panel animation.
+- [**Titanic**](https://github.com/AlKaidfs/Titanic) — Survival prediction with logistic regression: feature engineering, learning curves and Kaggle-style submission.
+- [**Digit Recognizer**](https://github.com/AlKaidfs/Digit-Recognizer) — CNN (TensorFlow/Keras) for MNIST handwritten digit recognition, with training curves, model comparison and confusion matrix.
+- [**Weibo**](https://github.com/AlKaidfs/Weibo) — Social network analysis on Weibo data: mention / topic / interaction / similarity networks, user influence scoring and cascade analysis.
+- [**ultralytics-main**](https://github.com/AlKaidfs/ultralytics-main) — YOLOv8 object detection experiment on a 7-class aquarium dataset, with training runs and weights.
+- [**PythonProject**](https://github.com/AlKaidfs/PythonProject) — YOLOv8 inference demo and PyTorch / CUDA environment check.
+- [**Login-register**](https://github.com/AlKaidfs/Login-register) — A pure HTML / CSS / JS login & register page with sliding panel animation.
 
 ## 📫 How to Reach Me
 
