@@ -53,6 +53,7 @@ Interested in machine learning, computer vision, and data analysis.
 
 ## 📫 How to Reach Me
 
+- 📧 Email: [alkaidfs@foxmail.com](mailto:alkaidfs@foxmail.com)
 - 💬 GitHub: [@AlKaidfs](https://github.com/AlKaidfs)
 
 ---
